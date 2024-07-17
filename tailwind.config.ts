@@ -6,6 +6,12 @@ const config: Config = {
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
+  safelist: [
+    "text-[#34AC61]",
+    "text-[#FF4EA8]",
+    "text-[#0000FF]",
+    "text-[#FFFF00]",
+  ],
   theme: {
     extend: {
       backgroundImage: {

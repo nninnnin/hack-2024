@@ -57,6 +57,10 @@ const Business = () => {
                     name: "아마존의 비즈니스 모델 - 냅킨에 그릴정도로 간단한",
                     url: "https://media.licdn.com/dms/image/C5612AQHjXz9qciDNDg/article-inline_image-shrink_400_744/0/1520256912742?e=1724889600&v=beta&t=QN8U2WoM0utWPOD-BAIK7IE27VFaf0IsK6QhcQZMlVk",
                   },
+                  {
+                    name: "Radish 비즈니스 모델 분석",
+                    url: "/bm-example.png",
+                  },
                 ],
               })
             }

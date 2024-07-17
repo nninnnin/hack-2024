@@ -56,7 +56,7 @@ const RolePage = () => {
 
           location.href = "/";
         }}
-        className="bg-slate-100 w-[50px] h-[50px] absolute right-0 bottom-0"
+        className="bg-transparent w-[50px] h-[50px] absolute right-0 bottom-0"
       ></button>
     </div>
   );

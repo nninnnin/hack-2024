@@ -45,23 +45,23 @@ const Visual = () => {
           <Dialog.Trigger
             onClick={() =>
               setDialog({
-                title: "디자인 목업(UX/UI)",
+                title: "목업 또는 와이어프레임",
                 description:
-                  "디자인 목업(UX/UI)은 팀의 프로젝트를 시각적으로 표현한 것입니다. 이를 통해 팀의 프로젝트를 설명하고, 팀의 비주얼리티를 전달할 수 있습니다.",
+                  "목업 또는 와이어프레임 작성을 통해 서비스의 구조와 사용성, 비주얼리티를 검증할 수 있습니다.",
                 examples: [
                   {
-                    name: "목업 예시 1",
-                    url: "https://www.researchgate.net/publication/241194731/figure/fig2/AS:392809023590401@1470664377080/Example-of-a-mockup.png",
+                    name: "목업 예시",
+                    url: "https://s3-alpha.figma.com/hub/file/5391638624/5eff6368-a163-42ec-a5ba-105cb53c575c-cover.png",
                   },
                   {
-                    name: "목업 예시 2",
-                    url: "https://s3-alpha.figma.com/hub/file/5391638624/5eff6368-a163-42ec-a5ba-105cb53c575c-cover.png",
+                    name: "와이어프레임 예시",
+                    url: "/wireframe-example.png",
                   },
                 ],
               })
             }
           >
-            디자인 목업(UX/UI)
+            디자인 목업 또는 와이어프레임
           </Dialog.Trigger>{" "}
           을 만들어 팀의 비주얼리티를 설득력있게 발표할 수 있도록 도와야 합니다.
         </Description>
